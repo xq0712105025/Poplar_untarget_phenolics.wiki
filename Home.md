@@ -38,6 +38,24 @@ Poplar_untarget_phenolics is a reproducible downstream LC–MS/MS analysis workf
 
 [Integrated workflow](https://github.com/xq0712105025/Poplar_untarget_phenolics#integrated-untargeted-metabolomics-workflow) · [SVG layout update](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/adfe7a17012d74ac3e002cf19d3862e60747e80f)
 
+### 2026-12-06 — Initial repository and working skill
+
+**Repository creation**
+- Initialize the public repository with its first README on December 6, 2026.
+- [Initial repository commit](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/50dc767d26bcec5b0ff1b7bd9460dae0d4fe86d8).
+
+**First functional implementation**
+- Add the original ChatGPT skill instructions (SKILL.md), Python analysis script, validation script, analysis rules, interface metadata and header-only Excel templates.
+- Intersect exact complete MZmine feature identifiers across two or more prescreened line-versus-WT volcano tables; assign shared features as Up, Down or Mixed using the signed log2 fold changes.
+- Extract Scan IDs and match existing GNPS annotations; retain matched and unmatched features, distinguish QC-passing and putative direct library matches, and apply positive- or negative-ion spectral screening.
+- Perform direction-specific chemical-class and pathway enrichment using supplied classifications, Fisher's exact test and Benjamini–Hochberg FDR correction.
+- Export aligned intersection and directional annotation/enrichment Excel workbooks, retain input provenance and validate the exported feature identifiers and values. Run locally with a JSON configuration or through the ChatGPT skill.
+- [First functional implementation](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/0275104139480b0294d70f93531773fc72aaa263).
+
+**Initial documentation**
+- Expand the README to describe supported input tables and GNPS fields, analysis rules, positive/negative mode, local and skill execution, output workbooks, enrichment backgrounds, validation and interpretation limitations.
+- [Initial README documentation](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/7d7d0026f631b61d8d55904f740981296f9d2458).
+
 ## Reproducibility and interpretation
 
 - Exact feature-string matching, direction assignment, polarity-aware spectral QC, classification coverage, empty intersections and overlap-count checks passed the bundled regression tests.
