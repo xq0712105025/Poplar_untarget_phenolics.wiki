@@ -38,6 +38,16 @@ Poplar_untarget_phenolics is a reproducible downstream LC–MS/MS analysis workf
 
 [Integrated workflow](https://github.com/xq0712105025/Poplar_untarget_phenolics#integrated-untargeted-metabolomics-workflow) · [SVG layout update](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/adfe7a17012d74ac3e002cf19d3862e60747e80f)
 
+**ChatGPT invocation prompts and usage documentation**
+
+- Add a dedicated **Copy-and-paste prompts** section under *Use in ChatGPT* in the README, with the link to the v1.0.1 stable Skill installation package.
+- Provide four ready-to-use prompts: Quick command for the complete workflow; Full analysis and reporting (recommended); Intersection and feature-overlap analysis only (without GNPS); and regeneration of Sankey/alluvial figures from an existing compatible workbook.
+- Explicitly specify the installed `poplar-untarget-phenolics` skill, acquisition polarity, input files, original prescreening criteria, spectral QC, consistent fallback taxonomy, enrichment backgrounds, and required outputs.
+- Link the worked synthetic output example to support interpretation of Excel tables, classification coverage, enrichment, Sankey and Venn figures.
+- Documentation-only update on `main`; the analysis code and published v1.0.1 release are unchanged.
+
+[ChatGPT prompts](https://github.com/xq0712105025/Poplar_untarget_phenolics#use-in-chatgpt) · [Worked output example](https://github.com/xq0712105025/Poplar_untarget_phenolics#worked-output-example-and-interpretation) · [v1.0.1 stable release](https://github.com/xq0712105025/Poplar_untarget_phenolics/releases/tag/v1.0.1) · [README update](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/e8318a7df2970978c60665942b915e77b3228e45)
+
 ### 2026-12-06 — Initial repository and working skill
 
 **Repository creation**
