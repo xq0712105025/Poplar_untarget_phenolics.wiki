@@ -4,6 +4,30 @@ Poplar_untarget_phenolics is a reproducible downstream LC–MS/MS analysis workf
 
 ## Development log
 
+### 2026-12-20 — Full GNPS annotation export and conventional names
+
+**All-run GNPS annotations and comparison fold changes**
+
+- Add `GNPS_All_FoldChanges` to the standard analysis workbook. Retain every uploaded GNPS record before QC and common-feature filtering, including annotations present in one or none of the volcano lists.
+- Export each comparison's original Feature identifier, FC, log2(FC), raw.pval and -log10(p), list membership, all-list presence and precursor-mass consistency checks.
+- Leave unavailable comparison values blank. Absence from a prescreened list does not mean FC=1, no change or biological absence. Comparison values are not individual replicate abundances.
+- Preserve the existing common-feature intersection, spectral QC, classification and enrichment definitions.
+
+**Conventional names**
+
+- Insert `Conventional_Name` immediately after `Compound_Name` in annotation sheets, preserving original GNPS names verbatim.
+- Remove database prefixes, adduct labels and collision-energy metadata, and select supplied readable synonyms using versioned offline rules.
+- Preserve suspect/conjugate/analogue qualifiers and mass shifts. Leave unsupported structural names and catalogue-only identifiers blank; do not infer or confirm compound identities.
+
+**Validation and documentation**
+
+- Check all-GNPS row retention, original numerical values, blanks, membership, name-column placement, tentative qualifiers, duplicate IDs and precursor consistency outside the common intersection.
+- Validate with a two-comparison negative-ion dataset and the existing regression suite. No experimental measurements are included in this public log.
+- Update README field definitions, synthetic examples, interpretation guidance, ChatGPT prompts and module links.
+- Available on current `main` and in the updated installed ChatGPT skill. The published v1.0.1 package remains unchanged; this update does not create a new release.
+
+[Full GNPS export and examples](https://github.com/xq0712105025/Poplar_untarget_phenolics#full-gnps-annotation-and-fold-change-export) · [Implementation](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/4216437ba10298db4acde8ed518ffffaea99de18) · [README update](https://github.com/xq0712105025/Poplar_untarget_phenolics/commit/74815083ce4f981c60cf103ccf19f7f075745391)
+
 ### 2026-12-19 — Classification, visualization and documentation updates
 
 **Automatic fallback chemical classification**
